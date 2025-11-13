@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Prisoner Problem</title>
+
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="outer-room">
+        <div class="box-room">
+        </div>
+
+    </div>
+
+</body>
+
+<script>
+    //create array with all 100 boxes
+    var boxes = Array.from({ length: 100 }, (_, i) => i + 1); // Array.from(items, mapFn)
+
+
+    var prisoners = Array.from({ length: 50 }, (_, i) => i + 1);
+
+    // create box
+    const box = document.createElement('div');
+
+    // shuffle box values
+    // using Fisher–Yates shuffle
+    function shuffle(arr) {
+        for (let i = arr.length - 1; i >= 1; i--) {
+
+            const j = Math.floor(Math.random() * (i + 1)); // pick random number
+            [arr[i], arr[j]] = [arr[j], arr[i]]; // switch places of values
+        }
+        return arr;
+    }
+
+
+
+
+
+
+</script>
+
+</html>
